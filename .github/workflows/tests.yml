@@ -12,4 +12,4 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
           pip install pytest httpx
-      - run: python -m pytest tests/
+      - run: python -m pytest devops-lab5-main/tests/
